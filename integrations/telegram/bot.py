@@ -14,6 +14,8 @@ from typing import Any, Iterable
 
 import requests
 
+import utils.transport
+import utils.session
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 EVENTS_FILE = os.getenv("SANCTIFIER_EVENTS_FILE", "events.json")
 POLL_INTERVAL = int(os.getenv("SANCTIFIER_TELEGRAM_POLL_INTERVAL", "10"))
