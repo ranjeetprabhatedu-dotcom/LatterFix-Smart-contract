@@ -4,6 +4,8 @@ import time
 import urllib.parse
 import requests
 
+import utils.transport
+import utils.session
 # 1. Read token from ~/.git-credentials
 creds_file = os.path.expanduser('~/.git-credentials')
 if not os.path.exists(creds_file):
